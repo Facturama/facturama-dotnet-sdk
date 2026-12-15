@@ -18,7 +18,7 @@ namespace MultiIssuerExamples
             var facturamaMultiEmisor = new FacturamaApiMultiemisor("tu_usuario", "tu_contraseña");
             //TestListCreateAndRemoveCsd(facturamaMultiEmisor);
             //TestCreateCfdiMultiemisor(facturamaMultiEmisor);// CFDI 3.3
-            //TestCreateCfdiMultiemisor40(facturamaMultiEmisor);// CFDI 4.0
+            TestCreateCfdiMultiemisor40(facturamaMultiEmisor);// CFDI 4.0
             //TestCreatePaymentCfdi(facturamaMultiEmisor);
             //TestCreatePaymentCfdi40(facturamaMultiEmisor); // Complemento de Pago 20
             //new ForeignTradeExampleAPILite(facturamaMultiEmisor).Run(); // Comercio Exterior
@@ -395,7 +395,19 @@ namespace MultiIssuerExamples
                 {
                     FiscalRegime = "601",
                     Name = "ESCUELA KEMPER URGATE",
-                    Rfc = "EKU9003173C9"
+                    Rfc = "EKU9003173C9",
+                    Address = new Address
+                    {
+                        Street = "Calle de prueba",
+                        ExteriorNumber = "123",
+                        InteriorNumber = "456",
+                        Neighborhood = "Colonia de prueba",
+                        Locality = "Localidad de prueba",
+                        Municipality = "Municipio de prueba",
+                        State = "Estado de prueba",
+                        Country = "México",
+                        ZipCode = "78140"
+                    }
                 },
                 Receiver = new Receiver
                 {
