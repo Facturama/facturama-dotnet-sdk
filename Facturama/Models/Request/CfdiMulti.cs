@@ -18,5 +18,7 @@ namespace Facturama.Models.Request
         public string FiscalRegime { get; set; }
         public string Rfc { get; set; }
         public string Name { get; set; }
+
+        public Address Address { get; set; }
     }
 }
